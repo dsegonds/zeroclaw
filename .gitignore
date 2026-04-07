@@ -58,3 +58,6 @@ playground/
 
 # Temporary rustc output
 rust_out
+
+# Local tooling scripts (cross-compile, deploy — must not leak into upstream PRs)
+scripts/local/
